@@ -1,0 +1,1 @@
+[![.github/workflows/azure-webapps-node.yml](https://github.com/Adidasuz/Adidasuzhub/actions/workflows/azure-webapps-node.yml/badge.svg)](https://github.com/Adidasuz/Adidasuzhub/actions/workflows/azure-webapps-node.yml)
